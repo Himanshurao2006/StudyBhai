@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172b26">
+<meta name="description" content="Explore independent coding and technical learning paths, plan your practice, and track your progress.">
+<title>StudyPath — Learning paths</title>
+<link rel="stylesheet" href="./assets/styles.css">
+<script src="./assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <a class="brand" href="#home" aria-label="StudyPath home"><span class="brand-mark" aria-hidden="true">S</span> StudyPath</a>
+  <nav aria-label="Main navigation"><a href="#home" id="nav-home" aria-current="page">Explore</a><a href="#saved" id="nav-saved">My learning</a></nav>
+  <button id="theme" class="icon-button" type="button" aria-label="Switch color theme" title="Switch color theme">◐</button>
+</header>
+<main id="main" tabindex="-1">
+  <section id="catalog">
+    <div class="hero">
+      <div class="hero-copy"><p class="eyebrow">YOUR NEXT SKILL STARTS HERE</p><h1>Learn with a plan.<br>Grow at your own pace.</h1><p>Choose a learning path, practice one topic at a time, and keep track of your progress.</p><a href="#tracks" class="primary">Explore paths <span aria-hidden="true">↓</span></a></div>
+      <div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-card"><span>Learning roadmap</span><div class="art-line"><b>✓</b><i></i></div><div class="art-line"><b>✓</b><i></i></div><div class="art-line"><b>3</b><i></i></div><div class="art-bottom">Small steps, real progress.</div></div><div class="art-chip">✧</div></div>
+    </div>
+    <section id="tracks" class="tracks">
+      <div class="section-heading"><div><p class="eyebrow">LEARNING LIBRARY</p><h2>Find your learning path</h2></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search paths…" aria-label="Search learning paths"></label></div>
+      <div id="filters" class="filters" aria-label="Filter learning paths"></div>
+      <p id="results" class="results" role="status"></p>
+      <div id="grid" class="grid"></div>
+    </section>
+  </section>
+  <section id="detail" class="detail" hidden></section>
+</main>
+<footer><span>StudyPath</span><p>Independent learning planner. No paid course materials are hosted.</p></footer>
+</body>
+</html>
